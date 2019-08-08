@@ -8,6 +8,10 @@ But, first of all, the following list is not a complete list. The main reason is
 
 ### During codeplex.com repository
 
+Jose Menendez <br />
+Created the first ribbon <br />
+https://github.com/orgs/RibbonWinForms/people/menendezpoo
+
 KoglTH <br />
 https://www.codeproject.com/Members/KoglTH
 
