@@ -58,4 +58,4 @@ to "RibbonForm".
 
 **Note:**
 
-Some behaviour of "RibbonForm" might **not working properly** in some unknown circumstances. We recommended that you to perform the test in your environment before delivering your application into production.
+Some behaviour of "RibbonForm" might **not be working properly** in some unknown circumstances. We recommend that you to perform the test in your environment before delivering your application into production.
