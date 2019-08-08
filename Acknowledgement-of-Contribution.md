@@ -6,14 +6,14 @@ But, first of all, the following list is not a complete list. The main reason is
 
 ## List of Notable Contributors According to Timeline
 
-### Heavily active during at codeplex.com repository
+### During codeplex.com repository
 
 KoglTH <br />
 https://www.codeproject.com/Members/KoglTH
 
 Kevin Carbis <br />
-https://github.com/orgs/RibbonWinForms/people/KevboSlice
-http://www.staffinder.net/carbisoft
+https://github.com/orgs/RibbonWinForms/people/KevboSlice <br />
+http://www.staffinder.net/carbisoft/ribbon.aspx
 
 Michael Spradlin <br />
 https://www.codeproject.com/Members/Michael-Spradlin
