@@ -21,12 +21,12 @@ Created 2010 Orb Style <br />
 https://github.com/orgs/RibbonWinForms/people/KevboSlice <br />
 http://www.staffinder.net/carbisoft/ribbon.aspx
 
+toATwork <br />
+https://www.codeproject.com/Members/Thomas-Oberndorfer
+
 Michael Spradlin <br />
 Created 2013 Orb Style <br />
 https://www.codeproject.com/Members/Michael-Spradlin
-
-toATwork <br />
-https://www.codeproject.com/Members/Thomas-Oberndorfer
 
 xsolon <br />
 https://github.com/xsolon
