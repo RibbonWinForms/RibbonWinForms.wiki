@@ -10,7 +10,8 @@ But, first of all, the following list is not a complete list. The main reason is
 
 Jose Menendez <br />
 Created the first ribbon <br />
-https://github.com/orgs/RibbonWinForms/people/menendezpoo
+https://github.com/orgs/RibbonWinForms/people/menendezpoo <br />
+https://www.codeproject.com/Articles/25907/A-Professional-Ribbon-You-Will-Use-Now-with-orb
 
 KoglTH <br />
 https://www.codeproject.com/Members/KoglTH
