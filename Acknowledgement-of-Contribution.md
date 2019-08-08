@@ -25,12 +25,11 @@ xsolon <br />
 https://github.com/xsolon
 
 ### Current Contributors in Github
-zii-dmg <br />
-vsc55 <br />
-Al-74 <br />
-MCCshreyas <br />
+tajbender <br />
 harborsiem <br />
 Florian Baldemaier <br />
-harborsiem <br />
-tajbender <br />
+MCCshreyas <br />
+Al-74 <br />
+vsc55 <br />
+zii-dmg <br />
 adriancs2 <br />
