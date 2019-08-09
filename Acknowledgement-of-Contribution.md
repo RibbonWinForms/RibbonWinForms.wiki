@@ -4,9 +4,7 @@ The following is a list of notable contributors that make this ribbon evolved in
 
 But, first of all, the following list is not a complete list. The main reason is, the old commit history back in codeplex.com is no more available for public. It is not possible to recall every contributions in the past, it is in deed our deep apology. If you remember any past team member or your name is not listed below, please contact us, so that we can update the member's name (or your name) to the following list. There were many more contributors which had contributed some important works one way or another.
 
-## List of Notable Contributors According to Timeline
-
-### During codeplex.com repository
+## Notable Contributors at codeplex.com - According to Timeline
 
 Jose Menendez <br />
 Created the first ribbon <br />
@@ -31,7 +29,7 @@ https://www.codeproject.com/Members/Michael-Spradlin
 xsolon <br />
 https://github.com/xsolon
 
-### Current Contributors in Github
+## Current Contributors in Github
 [tajbender](https://github.com/tajbender)<br />
 [harborsiem](https://github.com/harborsiem)<br />
 Florian Baldemaier <br />
