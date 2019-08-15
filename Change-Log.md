@@ -1,3 +1,6 @@
+Version 6 [Still in Development]
+* CHANGE: Property `Ribbon.OrbText` is now mandatory to fix drawing issues
+
 2019
 * several fixes of RibbonForm compatibility in Windows 10
 
