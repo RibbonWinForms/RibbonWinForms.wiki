@@ -1,5 +1,9 @@
 Free / Open Source alternative ribbons:
 
+### Windows Ribbon Framework
+https://docs.microsoft.com/en-us/windows/win32/windowsribbon/-uiplat-windowsribbon-entry <br />
+Support Windows 7 onwards.
+
 ### Krypton WinForms components for .NET
 https://github.com/ComponentFactory/Krypton
 
