@@ -6,7 +6,7 @@ But, first of all, the following list is not a complete list. The main reason is
 
 ## Notable Contributors at codeplex.com - According to Timeline
 
-Jose Menendez <br />
+Jose Menendez Póo<br />
 Created the first ribbon <br />
 https://github.com/menendezpoo <br />
 https://www.codeproject.com/Articles/25907/A-Professional-Ribbon-You-Will-Use-Now-with-orb
