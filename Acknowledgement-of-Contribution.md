@@ -37,4 +37,3 @@ Florian Baldemaier <br />
 [Al-74](https://github.com/Al-74) <br />
 [vsc55](https://github.com/vsc55)<br />
 [zii-dmg](https://github.com/zii-dmg) <br />
-[adriancs2](https://github.com/adriancs2) <br />
