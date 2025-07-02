@@ -13,6 +13,7 @@ https://github.com/ennerperez/RibbonLib <br />
 https://www.nuget.org/packages/RibbonLib
 
 ### Windows Ribbon for WinForms 
+https://github.com/harborsiem/WinForms-Ribbon <br />
 https://github.com/harborsiem/WindowsRibbon <br />
 https://github.com/ennerperez/RibbonLib <br />
 http://windowsribbon.codeplex.com <br />
